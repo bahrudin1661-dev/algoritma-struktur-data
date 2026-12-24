@@ -18,14 +18,23 @@ def tambahkan_mahasiswa():
                 "nilai": nilai
             }
             mahasiswa.append(mahasiswa_baru)
+    return jumlah_mahasiswa
 def tampilkan_mahasiswa():
-    print(mahasiswa)
+    for a in mahasiswa:
+        if a["nilai"] > 75:
+            keterangan = "lulus"
+        else:
+            keterangan = "gagal"
+        print(f"nama : {a["nama"]}\nnilai : {a["nilai"]}\nketerangan : {keterangan}\n===============")
+
+
 def menghitung_rata_rata(daftar):
     hasil = 0
     for mahasiswa in daftar:
         hasil += mahasiswa["nilai"]
     rata_rata = hasil / len(daftar)
-    return rata_rata
+    return rata_rata, hasil
+    
 
 while True:
     tampilan_awal()
@@ -35,10 +44,16 @@ while True:
     elif pilihan == 2:
         tampilkan_mahasiswa()
     elif pilihan == 3:
-        hasil_rata_rata = menghitung_rata_rata(mahasiswa)
-        print("Rata-rata nilai:", hasil_rata_rata)
+        hasil_rata_rata, hasil = menghitung_rata_rata(mahasiswa)
+        print("================================")
+        print("========rata rata nilai=========\n")
+        print(f"jumlah mahasiswa : {len(mahasiswa)}")
+        print("seluruh nilai : ", hasil)
+        print("Rata-rata nilai:", hasil_rata_rata:.2f)
     elif pilihan == 4:
+        print("TERIMA KASIH TELAH MENGGUNAKAN LAYANAN KAMI")
         break
     else:
-        break
+        print("masukkan pilihan yang ada")
+        
     

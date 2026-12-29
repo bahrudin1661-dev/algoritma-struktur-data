@@ -10,3 +10,10 @@ df = pd.DataFrame({
     "IPK": [2.4, 2.3, 2.1]
 })
 print(df)
+
+import json
+
+with open("barang.json", "r") as file:
+    gudang = json.load(file)
+df_gudang = pd.DataFrame(gudang)
+print(df_gudang)

@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "barang": "sendok",
+        "harga": 9000.0,
+        "stok": 3
+    },
+    {
+        "barang": "mangkok",
+        "harga": 9000.0,
+        "stok": 3
+    },
+    {
+        "barang": "rotan",
+        "harga": 7000.0,
+        "stok": 9
+    },
+    {
+        "barang": "air aqua",
+        "harga": 9000.0,
+        "stok": 2
+    }
+]
